@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My complaints - Karachi Awaaz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@500&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Nastaliq+Urdu:wght@400..700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="citizen">
+<div class="app">
+  <aside class="side" id="side">
+    <a class="brand" href="index.html"><span class="brand-mark"><i data-i="megaphone"></i></span><span data-t>Karachi Awaaz</span></a>
+    <nav aria-label="Dashboard"><a href="citizen.html" data-nav="citizen"><i data-i="home"></i><span data-t>Overview</span></a><a href="report.html" data-nav="report"><i data-i="plus"></i><span data-t>Report a problem</span></a><a href="track.html" data-nav="track"><i data-i="search"></i><span data-t>Track a complaint</span></a><a href="transparency.html" data-nav="transparency"><i data-i="chart"></i><span data-t>Public dashboard</span></a></nav>
+    <a href="login.html" style="display:flex;gap:.75rem;align-items:center;padding:.62rem .75rem;border-radius:9px;color:var(--side-ink);text-decoration:none;font-weight:550;font-size:.94rem"><i data-i="logout"></i><span data-t>Log out</span></a>
+    <div class="who"><span class="avatar">A</span><div><div class="nm">Ayesha Khan</div><div class="rl" data-t>Citizen</div></div></div>
+  </aside>
+  <div class="scrim"></div>
+  <main class="main">
+    <div class="dash-top">
+      <button class="icon-btn side-toggle" type="button" aria-label="Open menu" data-t-aria-label><i data-i="menu"></i></button>
+      <h1 data-t>My complaints</h1>
+      <div class="spacer"><button class="icon-btn lang-btn" id="langBtn" type="button"><i data-i="globe"></i><span>اردو</span></button>
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme" data-t-aria-label></button></div>
+    </div>
+    <div class="monsoon" id="monsoonBanner" role="alert"><i data-i="rain"></i><span data-t>Monsoon mode is on. Flooding, open drains and electrocution risks are handled first.</span></div>
+
+<div class="grid cols-4" style="margin-block-end:1.2rem">
+  <div class="card stat"><span class="stat-ico si-info"><i data-i="clock"></i></span><span class="v">2</span><span class="l" data-t>Open</span></div><div class="card stat"><span class="stat-ico si-warn"><i data-i="flag"></i></span><span class="v">1</span><span class="l" data-t>In progress</span></div><div class="card stat"><span class="stat-ico si-good"><i data-i="okc"></i></span><span class="v">5</span><span class="l" data-t>Resolved</span></div><div class="card stat"><span class="stat-ico si-bad"><i data-i="x"></i></span><span class="v">1</span><span class="l" data-t>Rejected</span></div>
+</div>
+<div class="grid cols-main" style="align-items:start">
+  <section class="stack">
+    <div class="card-head" style="margin:0"><h3 data-t>My complaints</h3><a class="btn btn-accent btn-sm" href="report.html"><i data-i="plus"></i><span data-t>New report</span></a></div>
+    <div class="table-wrap"><table class="t"><thead><tr><th data-t>Tracking ID</th><th data-t>Problem</th><th data-t>Category</th><th data-t>Status</th></tr></thead><tbody><tr><td class="id"><a href="track.html?id=KHI-2026-004512">KHI-2026-004512</a></td><td>Overflowing manhole near Lyari Expressway</td><td data-t>Sewerage and drainage</td><td><span class="badge b-progress" data-t>In progress</span></td></tr><tr><td class="id"><a href="track.html?id=KHI-2026-004388">KHI-2026-004388</a></td><td>Streetlight not working on Street 14</td><td data-t>Streetlights</td><td><span class="badge b-progress" data-t>Assigned</span></td></tr><tr><td class="id"><a href="track.html?id=KHI-2026-004101">KHI-2026-004101</a></td><td>Garbage not collected for 5 days</td><td data-t>Garbage and sanitation</td><td><span class="badge b-done" data-t>Resolved</span></td></tr><tr><td class="id"><a href="track.html?id=KHI-2026-003970">KHI-2026-003970</a></td><td>No water supply since Sunday</td><td data-t>Water supply</td><td><span class="badge b-done" data-t>Resolved</span></td></tr><tr><td class="id"><a href="track.html?id=KHI-2026-003644">KHI-2026-003644</a></td><td>Pothole outside the school gate</td><td data-t>Roads and footpaths</td><td><span class="badge b-bad" data-t>Rejected</span></td></tr></tbody></table></div>
+    <section class="card"><div class="card-head"><h3 data-t>Problems near you</h3><span class="small muted" data-t>Support them instead of filing again</span></div>
+      <div class="nearby">
+        <div class="nearby-item"><div><div class="t1" style="font-weight:600" data-t>Open nullah behind the market</div><div class="small muted" data-t>Gulshan-e-Iqbal · 31 people affected</div></div><button class="btn btn-ghost btn-sm me-too" type="button"><i data-i="thumb"></i><span data-t>Me too</span></button></div>
+        <div class="nearby-item"><div><div class="t1" style="font-weight:600" data-t>Broken road after the pipe repair</div><div class="small muted" data-t>Gulshan-e-Iqbal · 12 people affected</div></div><button class="btn btn-ghost btn-sm me-too" type="button"><i data-i="thumb"></i><span data-t>Me too</span></button></div>
+      </div></section>
+  </section>
+  <section class="card">
+    <div class="card-head"><h3 data-t>Notifications</h3><button class="btn btn-ghost btn-sm" id="markRead" type="button" data-t>Mark all as read</button></div>
+    <ul class="list" id="notifs">
+      <li><span class="dot-unread"></span><div class="grow"><div class="t1" data-t>Your complaint is in progress</div><div class="small muted">KHI-2026-004512 · 8:30 am</div></div></li>
+      <li><span class="dot-unread"></span><div class="grow"><div class="t1" data-t>Assigned to a field team</div><div class="small muted">KHI-2026-004388 · Yesterday</div></div></li>
+      <li><span style="width:9px"></span><div class="grow"><div class="t1" data-t>Please confirm the fix</div><div class="small muted">KHI-2026-004101 · Monday</div></div></li>
+      <li><span style="width:9px"></span><div class="grow"><div class="t1" data-t>Complaint rejected: outside our area</div><div class="small muted">KHI-2026-003644 · Last week</div></div></li>
+    </ul>
+  </section>
+</div>
+  </main>
+</div>
+
+<script src="assets/i18n-ur.js"></script>
+<script src="assets/local-db.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin overview - Karachi Awaaz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@500&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Nastaliq+Urdu:wght@400..700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="admin">
+<div class="app">
+  <aside class="side" id="side">
+    <a class="brand" href="index.html"><span class="brand-mark"><i data-i="megaphone"></i></span><span data-t>Karachi Awaaz</span></a>
+    <nav aria-label="Dashboard"><a href="admin.html" data-nav="admin"><i data-i="home"></i><span data-t>Overview</span></a><a href="department.html" data-nav="department"><i data-i="list"></i><span data-t>Department inbox</span></a><a href="transparency.html" data-nav="transparency"><i data-i="chart"></i><span data-t>Public dashboard</span></a></nav>
+    <a href="login.html" style="display:flex;gap:.75rem;align-items:center;padding:.62rem .75rem;border-radius:9px;color:var(--side-ink);text-decoration:none;font-weight:550;font-size:.94rem"><i data-i="logout"></i><span data-t>Log out</span></a>
+    <div class="who"><span class="avatar">N</span><div><div class="nm">Nadia Hussain</div><div class="rl" data-t>Platform admin</div></div></div>
+  </aside>
+  <div class="scrim"></div>
+  <main class="main">
+    <div class="dash-top">
+      <button class="icon-btn side-toggle" type="button" aria-label="Open menu" data-t-aria-label><i data-i="menu"></i></button>
+      <h1 data-t>Admin overview</h1>
+      <div class="spacer"><button class="icon-btn lang-btn" id="langBtn" type="button"><i data-i="globe"></i><span>اردو</span></button>
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme" data-t-aria-label></button></div>
+    </div>
+    <div class="monsoon" id="monsoonBanner" role="alert"><i data-i="rain"></i><span data-t>Monsoon mode is on. Flooding, open drains and electrocution risks are handled first.</span></div>
+
+<div class="card row between" style="margin-block-end:1.2rem;background:var(--info-soft);border-color:transparent">
+  <div class="row"><span class="stat-ico si-info" style="margin:0"><i data-i="rain"></i></span><div><strong data-t>Monsoon mode</strong><div class="small muted" data-t>Shows a banner on every page and moves flooding and electrocution risks to the top of every queue.</div></div></div>
+  <label class="switch"><input type="checkbox" id="monsoonSw" aria-label="Monsoon mode" data-t-aria-label><span></span></label>
+</div>
+<div class="grid cols-4" style="margin-block-end:1.2rem">
+  <div class="card stat"><span class="stat-ico si-info"><i data-i="list"></i></span><span class="v">12,480</span><span class="l" data-t>Complaints this year</span></div><div class="card stat"><span class="stat-ico si-warn"><i data-i="clock"></i></span><span class="v">1,236</span><span class="l" data-t>Open now</span></div><div class="card stat"><span class="stat-ico si-bad"><i data-i="flag"></i></span><span class="v">412</span><span class="l" data-t>Overdue</span></div><div class="card stat"><span class="stat-ico si-good"><i data-i="okc"></i></span><span class="v">3.4 days</span><span class="l" data-t>Average time to fix</span></div>
+</div>
+<div class="grid cols-2" style="align-items:start;margin-block-end:1rem">
+  <section class="card"><div class="card-head"><h3 data-t>Complaints by category</h3></div><div class="bars">
+    <div class="bar-row"><span data-t>Sewerage and drainage</span><div class="bar"><i class="" style="width:86%"></i></div><span class="val num">2840</span></div><div class="bar-row"><span data-t>Water supply</span><div class="bar"><i class="" style="width:72%"></i></div><span class="val num">2210</span></div><div class="bar-row"><span data-t>Garbage and sanitation</span><div class="bar"><i class="" style="width:64%"></i></div><span class="val num">1960</span></div><div class="bar-row"><span data-t>Roads and footpaths</span><div class="bar"><i class="" style="width:48%"></i></div><span class="val num">1480</span></div><div class="bar-row"><span data-t>Electricity</span><div class="bar"><i class="" style="width:40%"></i></div><span class="val num">1240</span></div><div class="bar-row"><span data-t>Streetlights</span><div class="bar"><i class="" style="width:28%"></i></div><span class="val num">860</span></div><div class="bar-row"><span data-t>Gas</span><div class="bar"><i class="" style="width:20%"></i></div><span class="val num">610</span></div></div></section>
+  <section class="card"><div class="card-head"><h3 data-t>Problem hotspots</h3></div><div class="kmap" id="heatMap"></div></section>
+</div>
+<div class="grid cols-main" style="align-items:start">
+  <section class="stack"><h3 data-t>All complaints</h3>
+    <div class="table-wrap"><table class="t"><thead><tr><th data-t>Tracking ID</th><th data-t>Problem</th><th data-t>Assigned department</th><th data-t>Status</th><th data-t>Action</th></tr></thead><tbody>
+      <tr><td class="id">KHI-2026-004633</td><td>Drain smell near the railway line</td><td><span class="badge b-new" data-t>Not accepted in 24 hours</span></td><td><button class="btn btn-ghost btn-sm" data-toast="Sent to KMC." type="button" data-t>Reassign</button></td></tr>
+      <tr><td class="id">KHI-2026-004618</td><td>Water leak on the bridge</td><td><span class="badge b-bad" data-t>Overdue</span></td><td><button class="btn btn-ghost btn-sm" data-toast="Escalated to the department head." type="button" data-t>Escalate</button></td></tr>
+      <tr><td class="id">KHI-2026-004597</td><td>Same pothole, reported again</td><td><span class="badge b-mute" data-t>Possible duplicate</span></td><td><button class="btn btn-ghost btn-sm" data-toast="Merged into KHI-2026-004388." type="button" data-t>Merge</button></td></tr>
+      <tr><td class="id">KHI-2026-004581</td><td>Abusive text in the description</td><td><span class="badge b-bad" data-t>Flagged as spam</span></td><td><button class="btn btn-ghost btn-sm" data-toast="Complaint removed and user warned." type="button" data-t>Remove</button></td></tr>
+    </tbody></table></div></section>
+  <section class="card"><div class="card-head"><h3 data-t>Most overdue departments</h3></div><div class="bars">
+    <div class="bar-row"><span data-t>SSWMB</span><div class="bar"><i class="bad" style="width:51%"></i></div><span class="val num">132</span></div><div class="bar-row"><span data-t>District municipal corporations</span><div class="bar"><i class="bad" style="width:45%"></i></div><span class="val num">118</span></div><div class="bar-row"><span data-t>KMC</span><div class="bar"><i class="warn" style="width:38%"></i></div><span class="val num">96</span></div><div class="bar-row"><span data-t>SSGC</span><div class="bar"><i class="warn" style="width:26%"></i></div><span class="val num">44</span></div><div class="bar-row"><span data-t>KWSC</span><div class="bar"><i class="warn" style="width:19%"></i></div><span class="val num">22</span></div></div></section>
+</div>
+  </main>
+</div>
+
+<script src="assets/i18n-ur.js"></script>
+<script src="assets/local-db.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

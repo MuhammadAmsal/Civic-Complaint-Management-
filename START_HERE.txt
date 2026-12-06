@@ -1,0 +1,24 @@
+KARACHI AWAAZ — START HERE
+
+1. Extract the ZIP file.
+2. Open the karachi-awaaz folder.
+3. On Windows, double-click start.bat (requires Python). It starts a local website at http://localhost:8000.
+   If Python is not installed, open the folder in VS Code and use the Live Server extension.
+4. Sign in using one of the demo accounts:
+
+Citizen:    citizen@karachiawaaz.pk / citizen123
+Department: department@karachiawaaz.pk / dept123
+Admin:      admin@karachiawaaz.pk / admin123
+
+Register new citizens from the login page. The admin can create more department accounts.
+Use the same browser profile for all roles so they share the same localStorage database.
+
+This is a local demonstration. Do not enter real personal information. It is not a secure production service.
+See README.md for workflows, limitations and future backend notes.
+
+
+LATEST FIXES (6 Dec 2026)
+- Public navigation consistently shows Log in when signed out and My dashboard when signed in.
+- Report a problem is gated for signed-out/non-citizen visitors; login returns citizens to the report form.
+- Department actions use a snackbar instead of success alerts.
+- Resolved/rejected complaints hide action controls and cannot be changed again from the department panel.

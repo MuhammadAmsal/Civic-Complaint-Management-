@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in - Karachi Awaaz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@500&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Nastaliq+Urdu:wght@400..700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="login">
+<div class="auth">
+  <section class="auth-art">
+    <a class="brand" href="index.html" style="color:#fff"><span class="brand-mark" style="background:var(--accent);color:var(--accent-ink)"><i data-i="megaphone"></i></span><span data-t>Karachi Awaaz</span></a>
+    <div style="padding-block-end:3rem">
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);max-width:16ch" data-t>Every complaint deserves an answer.</h2>
+      <p style="margin-block-start:1rem;max-width:40ch;opacity:.8" data-t>Log in to follow your complaints, or to work through your department's inbox.</p>
+    </div>
+    <div class="trim" aria-hidden="true"></div>
+  </section>
+  <section class="auth-form">
+    <div class="row between"><div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-p="login" aria-selected="true" data-t>Log in</button>
+      <button class="tab" role="tab" data-p="register" aria-selected="false" data-t>Create account</button></div>
+      <span class="tools" style="display:flex;gap:.5rem"><button class="icon-btn lang-btn" id="langBtn" type="button"><i data-i="globe"></i><span>اردو</span></button>
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme" data-t-aria-label></button></span></div>
+
+    <div id="loginPanel">
+      <form id="loginForm" class="stack" novalidate>
+        <div class="field"><label for="role" data-t>I am a</label>
+          <select class="select" id="role"><option value="citizen" data-t>Citizen</option><option value="department" data-t>Department staff</option><option value="admin" data-t>Platform admin</option></select></div>
+        <div class="field"><label for="email" data-t>Email</label><input class="input" id="email" type="email" autocomplete="email" placeholder="name@example.com"></div>
+        <div class="field"><label for="pw" data-t>Password</label><input class="input" id="pw" type="password" autocomplete="current-password"></div>
+        <p class="err" id="lErr" role="alert" data-t>Enter a valid email and a password of at least 6 characters.</p>
+        <button class="btn btn-primary btn-block" type="submit" data-t>Log in</button>
+      </form>
+      <hr class="sep">
+      <p class="small muted" style="margin-block-end:.6rem" data-t>Demo accounts (use the matching role): citizen@karachiawaaz.pk / citizen123 · department@karachiawaaz.pk / dept123 · admin@karachiawaaz.pk / admin123</p>
+      <div class="demo-links"><a class="btn btn-ghost btn-sm" href="citizen.html" data-t>Citizen dashboard</a><a class="btn btn-ghost btn-sm" href="department.html" data-t>Department dashboard</a><a class="btn btn-ghost btn-sm" href="admin.html" data-t>Admin dashboard</a></div>
+    </div>
+
+    <div id="registerPanel" hidden>
+      <form id="regForm" class="stack">
+        <div class="field"><label for="rname" data-t>Full name</label><input class="input" id="rname" required></div>
+        <div class="form-grid">
+          <div class="field"><label for="remail" data-t>Email</label><input class="input" id="remail" type="email" required></div>
+          <div class="field"><label for="rphone" data-t>Phone (optional)</label><input class="input" id="rphone" type="tel" placeholder="03xx xxxxxxx"></div>
+        </div>
+        <div class="field"><label for="rpw" data-t>Password</label><input class="input" id="rpw" type="password" minlength="6" required></div>
+        <button class="btn btn-accent btn-block" type="submit" data-t>Create account</button>
+      </form>
+    </div>
+  </section>
+</div>
+
+<script src="assets/i18n-ur.js"></script>
+<script src="assets/local-db.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karachi Awaaz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@500&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Nastaliq+Urdu:wght@400..700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark"><i data-i="megaphone"></i></span><span data-t>Karachi Awaaz</span></a>
+    <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" data-t-aria-label><i data-i="menu"></i></button>
+    <nav class="nav" aria-label="Main">
+      <a class="link" data-nav="home" href="index.html" data-t>Home</a>
+      <a class="link" data-nav="report" href="report.html" data-t>Report a problem</a>
+      <a class="link" data-nav="track" href="track.html" data-t>Track a complaint</a>
+      <a class="link" data-nav="transparency" href="transparency.html" data-t>Public dashboard</a>
+      <span class="tools">
+        <button class="icon-btn lang-btn" id="langBtn" type="button"><i data-i="globe"></i><span>اردو</span></button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme" data-t-aria-label></button>
+        <a class="btn btn-primary btn-sm" href="login.html" data-t>Log in</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap"><div class="monsoon" id="monsoonBanner" role="alert"><i data-i="rain"></i><span data-t>Monsoon mode is on. Flooding, open drains and electrocution risks are handled first.</span></div></div>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 data-t>Report it. Track it. See it fixed.</h1>
+      <p class="lede" data-t>One place for every civic problem in Karachi: sewage, water, gas, electricity, garbage, roads and more. Each report goes straight to the department that owns the fix.</p>
+      <div class="cta-row">
+        <a class="btn btn-accent" href="report.html"><i data-i="plus"></i><span data-t>Report a problem</span></a>
+        <a class="btn btn-ghost" href="track.html"><i data-i="search"></i><span data-t>Track a complaint</span></a>
+      </div>
+      <p class="hero-note"><i data-i="shield"></i><span data-t>Your name and phone number are never shown on public pages.</span></p>
+    </div>
+
+    <article class="ticket" aria-label="Sample complaint">
+      <div class="ticket-head">
+        <div>
+          <div class="small muted" data-t>Sample complaint</div>
+          <div class="ticket-id">KHI-2026-004512</div>
+          <h3 style="margin-top:.5rem" data-t>Overflowing manhole near Lyari Expressway</h3>
+        </div>
+        <span class="badge b-progress" data-t>In progress</span>
+      </div>
+      <div class="ticket-body">
+        <ol class="timeline">
+          <li class="done"><span class="tl-dot"><i data-i="check"></i></span><div><div class="tl-title" data-t>Submitted with photo and map pin</div><div class="tl-meta" data-t>Monday, 9:12 am</div></div></li>
+          <li class="done"><span class="tl-dot"><i data-i="check"></i></span><div><div class="tl-title" data-t>Sent to KWSC automatically</div><div class="tl-meta" data-t>Monday, 9:12 am</div></div></li>
+          <li class="done"><span class="tl-dot"><i data-i="check"></i></span><div><div class="tl-title" data-t>Assigned to the Lyari field team</div><div class="tl-meta" data-t>Monday, 2:40 pm</div></div></li>
+          <li class="now"><span class="tl-dot"><i data-i="clock"></i></span><div><div class="tl-title" data-t>Crew on site</div><div class="tl-meta" data-t>Target: fixed within 31 hours</div></div></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</section>
+<div class="trim" aria-hidden="true"></div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><h2 data-t>What can you report?</h2><p data-t>Pick the closest category. We choose the right department from the category and your location.</p></div>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<section class="section band">
+  <div class="wrap">
+    <div class="section-head"><div><h2 data-t>How a complaint moves</h2><p data-t>Every step is logged with a time, so you always know where it stands.</p></div></div>
+    <div class="steps">
+      <div class="step"><h3 data-t>You report</h3><p data-t>Choose a category, drop a pin, add a photo. It takes about two minutes.</p></div>
+      <div class="step"><h3 data-t>We route</h3><p data-t>The complaint lands in the inbox of the department responsible for that area.</p></div>
+      <div class="step"><h3 data-t>They fix</h3><p data-t>A staff member is assigned and uploads a photo of the finished work.</p></div>
+      <div class="step"><h3 data-t>You confirm</h3><p data-t>You confirm the fix or reopen the complaint. Overdue work is escalated.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid cols-2" style="align-items:center;gap:2.5rem">
+    <div>
+      <h2 data-t>See where problems keep coming back</h2>
+      <p class="muted" style="margin-block:.8rem 1.4rem;max-width:48ch" data-t>The public dashboard shows hotspots and how fast each department responds. Areas that are ignored become visible.</p>
+      <a class="btn btn-primary" href="transparency.html"><span data-t>Open the public dashboard</span><i class="flip" data-i="arrow"></i></a>
+    </div>
+    <div class="kmap" id="homeMap"></div>
+  </div>
+</section>
+
+<section class="section" style="padding-block-start:0">
+  <div class="wrap">
+    <div class="sos">
+      <strong data-t>In danger right now? Call, do not wait for a reply here.</strong>
+      <div class="sos-list">
+        <span><span data-t>Rescue</span> <b>1122</b></span>
+        <span><span data-t>Police</span> <b>15</b></span>
+        <span><span data-t>Fire</span> <b>16</b></span>
+        <span><span data-t>Edhi</span> <b>115</b></span>
+        <span><span data-t>Gas leak (SSGC)</span> <b>1199</b></span>
+        <span><span data-t>K-Electric</span> <b>118</b></span>
+      </div>
+    </div>
+    <p class="small muted" style="margin-block-start:.6rem" data-t>Confirm these numbers with each agency before launch.</p>
+  </div>
+</section>
+</main>
+
+<div class="trim" aria-hidden="true"></div>
+<footer class="footer">
+  <div class="wrap cols">
+    <div><a class="brand" href="index.html" style="color:#fff"><span class="brand-mark"><i data-i="megaphone"></i></span><span data-t>Karachi Awaaz</span></a>
+      <p style="margin-block-start:.8rem;max-width:36ch" data-t>A citizen platform for reporting and tracking civic problems across Karachi.</p></div>
+    <div><strong style="color:#fff" data-t>For citizens</strong><div class="stack" style="gap:.4rem;margin-block-start:.6rem"><a href="report.html" data-t>Report a problem</a><a href="track.html" data-t>Track a complaint</a><a href="transparency.html" data-t>Public dashboard</a></div></div>
+    <div><strong style="color:#fff" data-t>For staff</strong><div class="stack" style="gap:.4rem;margin-block-start:.6rem"><a href="login.html" data-t>Department login</a><a href="department.html" data-t>Department dashboard</a><a href="admin.html" data-t>Admin dashboard</a></div></div>
+  </div>
+</footer>
+
+<script src="assets/i18n-ur.js"></script>
+<script src="assets/local-db.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report a problem - Karachi Awaaz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@500&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Nastaliq+Urdu:wght@400..700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="report">
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark"><i data-i="megaphone"></i></span><span data-t>Karachi Awaaz</span></a>
+    <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" data-t-aria-label><i data-i="menu"></i></button>
+    <nav class="nav" aria-label="Main">
+      <a class="link" data-nav="home" href="index.html" data-t>Home</a>
+      <a class="link" data-nav="report" href="report.html" data-t>Report a problem</a>
+      <a class="link" data-nav="track" href="track.html" data-t>Track a complaint</a>
+      <a class="link" data-nav="transparency" href="transparency.html" data-t>Public dashboard</a>
+      <span class="tools">
+        <button class="icon-btn lang-btn" id="langBtn" type="button"><i data-i="globe"></i><span>اردو</span></button>
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme" data-t-aria-label></button>
+        <a class="btn btn-primary btn-sm" href="login.html" data-t>Log in</a>
+      </span>
+    </nav>
+  </div>
+</header>
+<div class="wrap"><div class="monsoon" id="monsoonBanner" role="alert"><i data-i="rain"></i><span data-t>Monsoon mode is on. Flooding, open drains and electrocution risks are handled first.</span></div></div>
+
+<main class="section" style="padding-block-start:2rem">
+<div class="wrap">
+  <div style="margin-block-end:1.8rem"><h1 style="font-size:clamp(1.9rem,4vw,2.8rem)" data-t>Report a problem</h1>
+  <p class="muted" style="margin-block-start:.6rem;max-width:56ch" data-t>Three short steps. We send it to the department that owns the fix and give you a tracking ID.</p></div>
+
+  <form id="reportForm" class="grid cols-main" style="align-items:start" novalidate>
+    <div class="stack">
+      <section class="card">
+        <div class="card-head"><h3 data-t>1. What is the problem?</h3></div>
+        <div class="cat-grid" id="catGrid" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))"></div>
+        <div class="field" style="margin-block-start:1rem"><label for="sub" data-t>Type of problem</label>
+          <select class="select" id="sub"><option data-t>Pick a category first</option></select></div>
+        <div class="crit-note" id="critNote" role="alert" style="margin-block-start:1rem"><i data-i="warn"></i><div><span data-t>This can put lives at risk. Keep away from it and call the emergency number for this service now.</span><div class="small" style="margin-block-start:.3rem;font-weight:500" data-t>Rescue 1122 · SSGC gas emergency 1199 · K-Electric 118</div></div></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head"><h3 data-t>2. Where is it?</h3><span class="small muted" id="pinned" data-t>Tap the map to drop a pin</span></div>
+        <div class="kmap" id="pickMap"></div>
+        <div class="form-grid" style="margin-block-start:1rem">
+          <div class="field"><label for="area" data-t>Area</label><select class="select" id="area"><option value="" data-t>Choose an area</option></select></div>
+          <div class="field"><label for="uc" data-t>Street or landmark</label><input class="input" id="uc" type="text" placeholder="Near the petrol pump on Rashid Minhas Road" data-t-placeholder></div>
+        </div>
+        <div id="nearbyWrap" hidden style="margin-block-start:1.2rem">
+          <div class="row between" style="margin-block-end:.6rem"><strong data-t>Already reported nearby</strong><span class="small muted" data-t>Support an existing complaint instead of filing a new one</span></div>
+          <div class="nearby" id="nearby"></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head"><h3 data-t>3. Tell us more</h3></div>
+        <div class="stack">
+          <div class="field"><label for="desc" data-t>Description</label>
+            <textarea class="textarea" id="desc" maxlength="600" placeholder="What is happening, since when, and who is affected?" data-t-placeholder></textarea>
+            <div class="hint" id="count">0 / 600</div></div>
+          <div>
+            <div class="label" style="margin-block-end:.4rem" data-t>Photos (up to 4)</div>
+            <div class="dropzone" id="drop" role="button" tabindex="0"><i data-i="camera"></i><strong data-t>Add photos</strong><span class="small" data-t>Drag them here or tap to choose. A clear photo gets the problem fixed faster.</span></div>
+            <input type="file" id="files" accept="image/*" multiple hidden>
+            <div class="thumbs" id="thumbs"></div>
+          </div>
+        </div>
+      </section>
+      <p class="err" id="formErr" role="alert"></p>
+    </div>
+
+    <aside class="summary-sticky card stack">
+      <h3 data-t>Your report</h3>
+      <dl class="kv"><dt data-t>Category</dt><dd id="sumCat">-</dd><dt data-t>Area</dt><dd id="sumArea">-</dd><dt data-t>Photos</dt><dd id="sumPhotos">0</dd></dl>
+      <div class="route-box"><span class="small muted" data-t>This will be sent to</span><span class="to" id="routeTo" data-t>Pick a category first</span><span class="small" id="routeSla"></span></div>
+      <p class="small muted" data-t>Your name and phone number stay private. Only the department sees them.</p>
+      <button class="btn btn-accent btn-block" type="submit"><i data-i="check"></i><span data-t>Submit complaint</span></button>
+    </aside>
+  </form>
+</div>
+</main>
+
+<div class="modal-back" id="doneModal" role="dialog" aria-modal="true" aria-labelledby="doneTitle">
+  <div class="modal">
+    <span class="big-check"><i data-i="check"></i></span>
+    <h2 id="doneTitle" data-t>Complaint submitted</h2>
+    <p class="muted"><span data-t>Sent to</span> <strong id="modalTo"></strong></p>
+    <div class="ticket" style="width:100%"><div class="ticket-head" style="justify-content:center;text-align:center"><div><div class="small muted" data-t>Your tracking ID</div><div class="ticket-id" id="newId" style="font-size:1.3rem"></div></div></div></div>
+    <p class="small muted" data-t>This is a prototype. Nothing is stored or sent yet.</p>
+    <div class="row" style="justify-content:center"><a class="btn btn-primary" id="trackLink" href="track.html"><span data-t>Track this complaint</span></a><a class="btn btn-ghost" href="index.html" data-t>Back to home</a></div>
+  </div>
+</div>
+<div class="trim" aria-hidden="true"></div>
+<footer class="footer">
+  <div class="wrap cols">
+    <div><a class="brand" href="index.html" style="color:#fff"><span class="brand-mark"><i data-i="megaphone"></i></span><span data-t>Karachi Awaaz</span></a>
+      <p style="margin-block-start:.8rem;max-width:36ch" data-t>A citizen platform for reporting and tracking civic problems across Karachi.</p></div>
+    <div><strong style="color:#fff" data-t>For citizens</strong><div class="stack" style="gap:.4rem;margin-block-start:.6rem"><a href="report.html" data-t>Report a problem</a><a href="track.html" data-t>Track a complaint</a><a href="transparency.html" data-t>Public dashboard</a></div></div>
+    <div><strong style="color:#fff" data-t>For staff</strong><div class="stack" style="gap:.4rem;margin-block-start:.6rem"><a href="login.html" data-t>Department login</a><a href="department.html" data-t>Department dashboard</a><a href="admin.html" data-t>Admin dashboard</a></div></div>
+  </div>
+</footer>
+
+<script src="assets/i18n-ur.js"></script>
+<script src="assets/local-db.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
